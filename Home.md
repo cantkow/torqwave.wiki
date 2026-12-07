@@ -36,7 +36,7 @@ It runs on macOS, Windows, and Linux with **zero telemetry, zero tracking, no ac
 - **Third-Party 64-Bit Plug-in Hosting:** Audio Units (macOS), VST3, clean-room 64-bit VST2, CLAP 1.2 (with custom plug-in UIs on all three operating systems), and LV2 (macOS and Linux), scanned out of process so a bad plug-in never takes down your session.
 - **Factory Sounds & Patterns:** 3,685 Torqwave Synth patches, 296 StringSwarm presets, a 64-pad Basic Drums machine with 54 synthesized drum sources, 1,024 unique sequences, and 116 multi-part kits across 37 musical styles.
 - **Open Interchange:** Clean-room DAWproject v1.0 import and export, FL Studio `.flp`/`.zip` import, ADM BWF export/import, MusicXML 3.1 export, `.mid` import/export, and Maschine, Battery 4, Massive X (experimental), Akai MPC, SFZ, and SF2 importers.
-- **Hardened Engineering:** Built on our clean-room, zero-JUCE C++20 runtime (**TorqCore**), backed by **32.87B+** ASan+UBSan parser fuzz runs (0 open crashes), **3,376+** automated tests across 128 suites, and **172** real-world studio fixes tracked publicly.
+- **Hardened Engineering:** Built on our clean-room, zero-JUCE C++20 runtime (**TorqCore**), backed by **32.87B+** ASan+UBSan parser fuzz runs (0 open crashes), **3,376+** automated tests across 128 suites, and **173** real-world studio fixes tracked publicly.
 
 ---
 

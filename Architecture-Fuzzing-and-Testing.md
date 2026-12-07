@@ -56,7 +56,7 @@ Torqwave builds a full console test suite (`TorqwaveTests`) alongside standalone
 - **Real-World Plug-in Audits:** Audited against **1,050 installed plug-ins** (954 working, 96.3% Apple Silicon pass rate, 0 VST3/CLAP crashes) plus an 83-plug-in flagship GUI and audio/MIDI torture sweep.
 - **83-Requirement ADM / Spatial Compliance Matrix:** Verified across four dedicated spatial test suites (see [`docs/verification/ADM-COMPLIANCE.md`](https://github.com/BobClawblaw/torqwave/blob/main/docs/verification/ADM-COMPLIANCE.md)).
 - **Live Video Sync Soak (`--video`):** 29 multi-codec video checks plus repeated live playback soaks verifying `0.0 ms` drift between video frames and the heard audio clock.
-- **Public Dogfooding Fix Log:** Every studio bug found in real use is logged openly in [`docs/DOGFOODING.md`](https://github.com/BobClawblaw/torqwave/blob/main/docs/DOGFOODING.md) (`172` fixes tracked on the road to `1.0.0`).
+- **Public Dogfooding Fix Log:** Every studio bug found in real use is logged openly in [`docs/DOGFOODING.md`](https://github.com/BobClawblaw/torqwave/blob/main/docs/DOGFOODING.md) (`173` fixes tracked on the road to `1.0.0`).
 
 ---
 
