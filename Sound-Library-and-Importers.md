@@ -2,7 +2,7 @@
 
 Torqwave works cleanly with real studio libraries and other DAWs. Search tens of thousands of sound effects locally with the **UCS Sound Library**, exchange sessions via **DAWproject v1.0**, open **FL Studio** projects directly, and import drum and sampler libraries without proprietary lock-in.
 
-![Torqwave UCS Sound Library panel with folder tree, search, and waveform preview](https://raw.githubusercontent.com/BobClawblaw/torqwave/main/docs/screenshots/guide-library.png)
+![Torqwave UCS Sound Library panel with folder tree, search, and waveform preview](https://raw.githubusercontent.com/cantkow/torqwave/main/docs/screenshots/guide-library.png)
 
 ---
 
@@ -63,7 +63,7 @@ Open an FL Studio `.flp` or zipped loop package directly via **File > Open** or 
 
 *Legacy SpectraBlade files (`.sbproject`, `.sbsession`, `.sbrack`) open directly in Torqwave.*
 
-![File Info metadata and Broadcast Wave editor](https://raw.githubusercontent.com/BobClawblaw/torqwave/main/docs/screenshots/guide-fileinfo.png)
+![File Info metadata and Broadcast Wave editor](https://raw.githubusercontent.com/cantkow/torqwave/main/docs/screenshots/guide-fileinfo.png)
 
 Open **File > File Info** to edit standard tags (Title, Artist, Album, Genre, Year, Track, Comment), embed front cover art (JPEG or PNG up to 8 MB), and edit Broadcast Wave (BWF) descriptions.
 

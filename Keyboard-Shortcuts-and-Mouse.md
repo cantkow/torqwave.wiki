@@ -4,7 +4,7 @@ Search, customize, export, or import any shortcut in **Settings > Keys** (**Wind
 
 > **Windows & Linux users:** Use `Ctrl` wherever `Cmd` is shown below, and `Alt` wherever `Option` is shown.
 
-![Settings > Keys shortcut editor](https://raw.githubusercontent.com/BobClawblaw/torqwave/main/docs/screenshots/guide-shortcuts.png)
+![Settings > Keys shortcut editor](https://raw.githubusercontent.com/cantkow/torqwave/main/docs/screenshots/guide-shortcuts.png)
 
 ---
 

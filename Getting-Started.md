@@ -6,7 +6,7 @@ This guide walks you through installing Torqwave, setting up your audio interfac
 
 ## 1. Download and Install
 
-Download the latest release for your system from [GitHub Releases](https://github.com/BobClawblaw/torqwave/releases/latest).
+Download the latest release for your system from [GitHub Releases](https://github.com/cantkow/torqwave/releases/latest).
 
 ### macOS 13+ (Apple Silicon & Intel Universal)
 1. Open `Torqwave-<version>.dmg` and drag **Torqwave.app** into **Applications**.

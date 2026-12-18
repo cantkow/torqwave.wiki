@@ -45,7 +45,7 @@ Customize how Torqwave looks and reads time in **Settings > Look** (`Cmd-,` / `C
 - **Hardware-Style Console Controls:** Recessed fader tracks with clear detents and tick marks. Double-click any slider or knob to snap it right back to its default value.
 - **Time Formats (*View > Time Format*):** Switch rulers and clocks between Minutes & Seconds, Decimal Seconds, Samples, Bars & Beats (optionally displaying clock time right underneath via **Multitrack > Tempo > Time with Bars**), and SMPTE timecodes (`23.976`, `24`, `25`, `29.97` drop-frame, `29.97` non-drop, and `30 fps`).
 
-![Torqwave Light theme showing the waveform editor and docked panels](https://raw.githubusercontent.com/BobClawblaw/torqwave/main/docs/screenshots/theme-light.png)
+![Torqwave Light theme showing the waveform editor and docked panels](https://raw.githubusercontent.com/cantkow/torqwave/main/docs/screenshots/theme-light.png)
 
 ---
 

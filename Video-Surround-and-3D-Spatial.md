@@ -2,7 +2,7 @@
 
 Torqwave is built for real audio-for-picture and immersive mixing: edit dialogue or score music to **frame-accurate video**, spot sound effects straight onto picture markers, mix in **5.1 or 7.1 surround**, or build **128-channel 3D spatial mixes** with clean-room **ADM BWF** export and import.
 
-![Torqwave Video panel docked beside the waveform editor](https://raw.githubusercontent.com/BobClawblaw/torqwave/main/docs/screenshots/guide-video.png)
+![Torqwave Video panel docked beside the waveform editor](https://raw.githubusercontent.com/cantkow/torqwave/main/docs/screenshots/guide-video.png)
 
 ---
 
@@ -69,7 +69,7 @@ Turn on **Multitrack > Surround > 3D Spatial / ADM Master (7.1.2 + Objects)** an
 - **Clean-room & not Dolby-certified:** Torqwave's ADM writer, reader, ITU-R BS.2127-1 renderer, and binaural headphone monitor are 100% clean-room AGPL-3.0 code with zero proprietary SDKs. Torqwave is **not affiliated with or certified by Dolby**, and exported masters have **not yet been hand-validated inside Dolby Atmos Renderer**.
 - **Binaural Distance is session-local:** Dolby stores binaural distance metadata in an undocumented proprietary chunk outside the open ADM XML whitelist. Torqwave saves Binaural Distance in your `.tqsession` for live headphone monitoring and omits proprietary chunks on export.
 - **Multichannel effects:** Hosted plug-ins run as linked stereo pairs (up to 8 pairs / 16 channels); native multichannel VST3/CLAP/AU speaker-arrangement negotiation is not yet implemented.
-- Full 83-requirement spec traceability lives in [`docs/verification/ADM-COMPLIANCE.md`](https://github.com/BobClawblaw/torqwave/blob/main/docs/verification/ADM-COMPLIANCE.md).
+- Full 83-requirement spec traceability lives in [`docs/verification/ADM-COMPLIANCE.md`](https://github.com/cantkow/torqwave/blob/main/docs/verification/ADM-COMPLIANCE.md).
 
 </details>
 

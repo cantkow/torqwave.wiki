@@ -2,13 +2,13 @@
 
 We believe good documentation tells you both how to fix common problems and what the software honestly does not do yet.
 
-![Torqwave Settings window](https://raw.githubusercontent.com/BobClawblaw/torqwave/main/docs/screenshots/guide-settings.png)
+![Torqwave Settings window](https://raw.githubusercontent.com/cantkow/torqwave/main/docs/screenshots/guide-settings.png)
 
 ---
 
 ## Where Torqwave Stands (Honest Limitations)
 
-Torqwave is in **Feature Lock toward 1.0.0**. That means we are focusing on real-world studio reliability and fixing rough edges until a full round of daily studio work adds zero new bugs to [`docs/DOGFOODING.md`](https://github.com/BobClawblaw/torqwave/blob/main/docs/DOGFOODING.md).
+Torqwave is in **Feature Lock toward 1.0.0**. That means we are focusing on real-world studio reliability and fixing rough edges until a full round of daily studio work adds zero new bugs to [`docs/DOGFOODING.md`](https://github.com/cantkow/torqwave/blob/main/docs/DOGFOODING.md).
 
 Here is a plain summary of current gaps, trade-offs, and intentional non-goals:
 
@@ -82,7 +82,7 @@ Open **Settings > Playback**, make sure **Frame-accurate video sync** is on (the
 
 ## Reporting a Bug
 
-Open an issue at **[github.com/BobClawblaw/torqwave/issues](https://github.com/BobClawblaw/torqwave/issues)** and include:
+Open an issue at **[github.com/cantkow/torqwave/issues](https://github.com/cantkow/torqwave/issues)** and include:
 1. Your **Torqwave version** (from **About Torqwave**, including commit/build date for source builds) and **OS / CPU**.
 2. **What you did**, what happened, and what you expected.
 3. The **file type or plug-in name/format** if one was involved.

@@ -2,7 +2,7 @@
 
 Write melodies, program expressive drums, read Grand-Staff notation, convert recordings to MIDI, and drive hardware synths, all inside the same Multitrack session.
 
-![Piano Roll editor with notes, scale grid, and velocity lane](https://raw.githubusercontent.com/BobClawblaw/torqwave/main/docs/screenshots/guide-pianoroll.png)
+![Piano Roll editor with notes, scale grid, and velocity lane](https://raw.githubusercontent.com/cantkow/torqwave/main/docs/screenshots/guide-pianoroll.png)
 
 ---
 
@@ -42,7 +42,7 @@ If you use third-party drum plug-ins (like Battery, Maschine, Superior Drummer, 
 
 Open **Window > Score / Notation (`Option-S`)** to view and edit MIDI on a classic treble and bass grand staff:
 
-![Grand-Staff Score view in Torqwave](https://raw.githubusercontent.com/BobClawblaw/torqwave/main/docs/screenshots/guide-score.png)
+![Grand-Staff Score view in Torqwave](https://raw.githubusercontent.com/cantkow/torqwave/main/docs/screenshots/guide-score.png)
 
 - **Smart note spelling:** Automatically spells sharps and flats to fit your session's key signature.
 - **Direct staff editing:** Click and drag notes right on the staff while listening live.

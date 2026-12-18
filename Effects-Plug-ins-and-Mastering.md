@@ -2,7 +2,7 @@
 
 Torqwave gives you **36 built-in plug-ins** ready the moment you open the app, native hosting for **5 third-party 64-bit plug-in formats**, and built-in **EBU R128 / ATSC A/85** loudness, delivery compliance, and mastering tools.
 
-![Parametric EQ with thermal spectrum heatmap and interactive bands](https://raw.githubusercontent.com/BobClawblaw/torqwave/main/docs/screenshots/guide-eq-dialog.png)
+![Parametric EQ with thermal spectrum heatmap and interactive bands](https://raw.githubusercontent.com/cantkow/torqwave/main/docs/screenshots/guide-eq-dialog.png)
 
 ---
 
@@ -73,7 +73,7 @@ Switch to **Window > Workspace > Analysis** to view **Levels**, **Frequency Anal
 
 When a track, mixer strip, or transport meter flashes red for clipping (`>= 0 dBFS`), it latches so you notice it, then **clears automatically** as soon as you pull down the fader, tweak or bypass an effect, or press Play again (or click the meter anytime to clear it manually).
 
-![Meet Delivery Spec dialog](https://raw.githubusercontent.com/BobClawblaw/torqwave/main/docs/screenshots/guide-delivery.png)
+![Meet Delivery Spec dialog](https://raw.githubusercontent.com/cantkow/torqwave/main/docs/screenshots/guide-delivery.png)
 
 ### Meeting a Broadcast or Streaming Spec in One Step
 Choose **Effects > Level and Loudness > Meet Delivery Spec...** to hit a target loudness and true-peak ceiling automatically with a clear PASS/FAIL report:

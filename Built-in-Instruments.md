@@ -10,7 +10,7 @@ Every instrument window shares the same fast preset strip at the top: **Previous
 
 A deep wavetable and sound-design synthesizer with **478 parameters** and **3,685 factory patches** (including 116 Complex multi-layered sound-design presets). Every patch renders identically sample for sample on both Apple Silicon and Intel Macs.
 
-![Torqwave Synth editor showing oscillators, filter, envelopes, and wavetable view](https://raw.githubusercontent.com/BobClawblaw/torqwave/main/docs/screenshots/guide-synth.png)
+![Torqwave Synth editor showing oscillators, filter, envelopes, and wavetable view](https://raw.githubusercontent.com/cantkow/torqwave/main/docs/screenshots/guide-synth.png)
 
 ### What You Can Do With It
 - **9 wavetable oscillators** plus custom **Sampled wavetables**: drag any audio file (or an open file from the Files panel) straight onto an oscillator's wavetable display to turn it into a playable wavetable.
@@ -21,7 +21,7 @@ A deep wavetable and sound-design synthesizer with **478 parameters** and **3,68
 ### Decrypt: Turn Any Audio Sample into a Playable Synth Patch
 Have a cool bass stab, lead, or synth tone from a sample pack and wish you had the synth patch for it? Open Torqwave Synth's **Decrypt** tab and drag that audio file right onto the scope:
 
-![Torqwave Synth Decrypt view matching an external recording to live synthesizer patch candidates](https://raw.githubusercontent.com/BobClawblaw/torqwave/main/docs/screenshots/guide-decrypt.png)
+![Torqwave Synth Decrypt view matching an external recording to live synthesizer patch candidates](https://raw.githubusercontent.com/cantkow/torqwave/main/docs/screenshots/guide-decrypt.png)
 
 1. Decrypt analyzes the note's timbre, attack, and decay, then evolves Torqwave Synth parameters locally to match it.
 2. It presents up to **8 distinct patch variations** on the scope along with a clickable **evolution chain** so you can hear how the match developed.
@@ -37,7 +37,7 @@ Torqwave Synth includes an experimental importer for Native Instruments **Massiv
 
 A **64-pad drum machine** combining **54 synthesized drum engines** with a **16-layer sampler per pad** and **8 stereo output buses**.
 
-![Basic Drums 64-pad view with pad controls and bus routing](https://raw.githubusercontent.com/BobClawblaw/torqwave/main/docs/screenshots/guide-drums.png)
+![Basic Drums 64-pad view with pad controls and bus routing](https://raw.githubusercontent.com/cantkow/torqwave/main/docs/screenshots/guide-drums.png)
 
 - **Ready out of the box:** Every General MIDI drum (all 47 pieces, pitches 35-81) plus extended banks comes pre-voiced with punchy built-in drum synths and click-free choke groups.
 - **Layer your own samples:** Drop up to 16 velocity-layered or round-robin samples onto any pad with per-pad trims, pitch, filter, envelopes, pan, and effects.
@@ -50,12 +50,12 @@ A **64-pad drum machine** combining **54 synthesized drum engines** with a **16-
 
 A dual-mode sampler for both **chromatic multisampled instruments (Keys)** and **beat/vocal slicing (Slices)**, with automatic pitch detection, automatic loop finding, and **Signalsmith Warp** time-stretching.
 
-![Torqwave Sampler Keys mode with waveform editor, loop points, and zone mapping](https://raw.githubusercontent.com/BobClawblaw/torqwave/main/docs/screenshots/guide-sampler.png)
+![Torqwave Sampler Keys mode with waveform editor, loop points, and zone mapping](https://raw.githubusercontent.com/cantkow/torqwave/main/docs/screenshots/guide-sampler.png)
 
 - **Keys mode:** Map single samples or full multi-velocity libraries across the keyboard with round-robin playback, forward/reverse/ping-pong loops, crossfades, one-shot mode, **Find Pitch**, and **Find Loop**.
 - **Slices mode:** Automatically chop drum breaks or vocal phrases at transients or embedded file markers, fine-tune slice handles by hand, and play slices across your keyboard (or turn any Multitrack audio clip straight into a sliced sampler track with its MIDI pattern placed for you).
 
-![Torqwave Sampler Slices mode cutting a loop across slice markers](https://raw.githubusercontent.com/BobClawblaw/torqwave/main/docs/screenshots/guide-sampler-slices.png)
+![Torqwave Sampler Slices mode cutting a loop across slice markers](https://raw.githubusercontent.com/cantkow/torqwave/main/docs/screenshots/guide-sampler-slices.png)
 
 - **Warp time-stretching:** Keep loops locked to your session tempo or stretch vocal samples across octaves without speeding them up.
 - **Open library import:** Loads **SFZ (`.sfz`)**, **SoundFont 2 (`.sf2`)** with bank/preset switching, and **Akai MPC Keygroups (`.xpm`)**.
@@ -66,7 +66,7 @@ A dual-mode sampler for both **chromatic multisampled instruments (Keys)** and *
 
 An expressive guitar, plucked-string, and ensemble synth with **296 factory presets**.
 
-![StringSwarm instrument window](https://raw.githubusercontent.com/BobClawblaw/torqwave/main/docs/screenshots/guide-swarm.png)
+![StringSwarm instrument window](https://raw.githubusercontent.com/cantkow/torqwave/main/docs/screenshots/guide-swarm.png)
 
 - **Expressive play modes:** Switch between **Poly**, **Legato**, and **Mono** with smooth portamento glide controlled by standard MIDI CC 5 (time) and CC 65 (on/off).
 - **Clean to Fuzz amp stages:** Includes Clean, Crunch, and Fuzz amps with a dedicated post-amp **Velocity** control so soft and hard playing still feels dynamic even through heavy fuzz.

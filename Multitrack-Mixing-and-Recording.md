@@ -2,7 +2,7 @@
 
 Press **`Cmd-4`** (`Ctrl-4` on Windows/Linux) or click **Multitrack** in the top-left corner to open Torqwave's non-destructive DAW timeline. Arrange audio clips, MIDI performances, and multi-channel Pattern Tracks, mix through buses, folders, and VCAs, record multi-take vocals or instruments, and export finished masters or stems.
 
-![Torqwave Multitrack Session view](https://raw.githubusercontent.com/BobClawblaw/torqwave/main/docs/screenshots/multitrack.png)
+![Torqwave Multitrack Session view](https://raw.githubusercontent.com/cantkow/torqwave/main/docs/screenshots/multitrack.png)
 
 ---
 

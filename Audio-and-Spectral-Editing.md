@@ -2,7 +2,7 @@
 
 The single-file Editor gives you sample-accurate waveform editing alongside an interactive spectrogram, surgical repair tools, time and pitch processing, and batch automation. Open it anytime from the top-left **Editor | Multitrack** toggle, or press `Cmd-1` (Waveform), `Cmd-2` (Spectrogram), or `Cmd-3` (both together).
 
-![Waveform and Spectrogram view in Torqwave](https://raw.githubusercontent.com/BobClawblaw/torqwave/main/docs/screenshots/editor.png)
+![Waveform and Spectrogram view in Torqwave](https://raw.githubusercontent.com/cantkow/torqwave/main/docs/screenshots/editor.png)
 
 ---
 
@@ -22,7 +22,7 @@ Every edit works on your current selection, or on the whole file if nothing is s
 
 While a waveform shows loudness over time, the spectrogram shows every frequency over time (low at the bottom, high at the top). A phone ring, chair squeak, camera click, or cough appears as its own distinct shape that you can erase or heal without touching the voice or music underneath.
 
-![Lasso selection drawn around an unwanted tone in the spectrogram](https://raw.githubusercontent.com/BobClawblaw/torqwave/main/docs/screenshots/guide-lasso.png)
+![Lasso selection drawn around an unwanted tone in the spectrogram](https://raw.githubusercontent.com/cantkow/torqwave/main/docs/screenshots/guide-lasso.png)
 
 ### Selection Tools
 
@@ -52,7 +52,7 @@ While a waveform shows loudness over time, the spectrogram shows every frequency
 
 All repair tools live under **Effects > Noise Reduction and Repair**. Each dialog lets you press `Space` to preview, click **Bypass** to compare dry vs wet, browse factory and user presets, and press `Return` to apply.
 
-![Noise Reduction dialog with Reduction, Threshold, Presets, Preview, and Bypass](https://raw.githubusercontent.com/BobClawblaw/torqwave/main/docs/screenshots/guide-noise-dialog.png)
+![Noise Reduction dialog with Reduction, Threshold, Presets, Preview, and Bypass](https://raw.githubusercontent.com/cantkow/torqwave/main/docs/screenshots/guide-noise-dialog.png)
 
 ### Cleaning Steady Background Noise (Hiss, Fans, Air Conditioning)
 1. Highlight a quiet stretch containing **only the background noise**.

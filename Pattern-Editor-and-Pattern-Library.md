@@ -2,7 +2,7 @@
 
 Torqwave gives you an FL-style **Pattern Editor** (Channel Rack), a cross-project **Pattern Library**, a standalone **Sequencer**, and a clip-launching **Idea Board**. Sketch drums, basslines, and chords in seconds, then paint those patterns straight onto Multitrack **Pattern Tracks**.
 
-![Pattern Editor with toolbar Key picker, pitch-labeled step pads, mini-knobs, and Graph drawer](https://raw.githubusercontent.com/BobClawblaw/torqwave/main/docs/screenshots/guide-pattern-editor.png)
+![Pattern Editor with toolbar Key picker, pitch-labeled step pads, mini-knobs, and Graph drawer](https://raw.githubusercontent.com/cantkow/torqwave/main/docs/screenshots/guide-pattern-editor.png)
 
 ---
 
@@ -51,7 +51,7 @@ Switch the transport to **`SONG`** and drag patterns from the **Patterns** panel
 
 The resizable **Patterns** panel shows **This Project** at the top and your unified, searchable **Pattern Library** tree right below it:
 
-![Patterns panel showing This Project and the organized Pattern Library tree](https://raw.githubusercontent.com/BobClawblaw/torqwave/main/docs/screenshots/guide-pattern-picker.png)
+![Patterns panel showing This Project and the organized Pattern Library tree](https://raw.githubusercontent.com/cantkow/torqwave/main/docs/screenshots/guide-pattern-picker.png)
 
 ### Four Places It Pulls From
 1. **My Library:** Patterns, single-channel sequences (`.tqseq`), and kits (`.tqkit`) you have saved.
@@ -72,7 +72,7 @@ The resizable **Patterns** panel shows **This Project** at the top and your unif
 
 For focused single-pattern authoring or clip-based jamming, switch to **Window > Workspace > Sequencer** (or open **Sequencer**, **Sequence Library**, and **Idea Board** from the **Window** menu):
 
-![Sequence Library and Sequencer view](https://raw.githubusercontent.com/BobClawblaw/torqwave/main/docs/screenshots/guide-presets.png)
+![Sequence Library and Sequencer view](https://raw.githubusercontent.com/cantkow/torqwave/main/docs/screenshots/guide-presets.png)
 
 - **Sequencer:** Combines a drum grid, Piano Roll, Score view, voice FX sidebar, and one-click **Make Variation** button. You can also double-click `.tqseq` or `.tqkit` files directly in Finder or Explorer to open them in Torqwave.
 - **Sequence Library:** Filter by search text, **By Style**, **Favourites (`F`)**, **Ratings (`0`-`5`)**, or click **Fits the Session** to narrow the library to patterns that match your current key and tempo.

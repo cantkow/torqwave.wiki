@@ -2,7 +2,7 @@
 
 Torqwave is built as a **100% clean-room, zero-JUCE, zero-telemetry C++20 application** under **AGPL-3.0**. This page explains how Torqwave is structured under the hood and how every audio codec, file importer, DSP processor, plug-in host, and UI panel is verified.
 
-![Torqwave Quality and Verification overview](https://raw.githubusercontent.com/BobClawblaw/torqwave/main/docs/screenshots/site-quality.png)
+![Torqwave Quality and Verification overview](https://raw.githubusercontent.com/cantkow/torqwave/main/docs/screenshots/site-quality.png)
 
 ---
 
@@ -41,7 +41,7 @@ Whenever you drop an unfamiliar WAV, FLAC, font, MIDI file, or third-party DAW p
 9. `fuzz_dawproject`: DAWproject v1.0 ZIP archives, zip-slip guards, XML validation, and routing-cycle rejection.
 10. `fuzz_session_patterns`: Hostile MIDI, XML envelopes, session edits, and multi-channel / loop-folded mixer renders.
 
-Full live campaign numbers and root-cause writeups live in [`docs/FUZZING.md`](https://github.com/BobClawblaw/torqwave/blob/main/docs/FUZZING.md).
+Full live campaign numbers and root-cause writeups live in [`docs/FUZZING.md`](https://github.com/cantkow/torqwave/blob/main/docs/FUZZING.md).
 
 ---
 
@@ -54,9 +54,9 @@ Torqwave builds a full console test suite (`TorqwaveTests`) alongside standalone
 - **`WaveSynth` 100% Bit-Identity (`--synth-identity`):** Confirms sample-for-sample identical synth output across existing patches, presets, and architectures whenever the synth changes.
 - **Interactive Desktop GUI Checks (`--gui-interaction`, `--theme-sweep`):** Verifies widgets, curved vector strokes, cross-panel drag-and-drop, Piano Roll and Score input, zero missing glyphs across all 10 themes, and deterministic guide screenshots.
 - **Real-World Plug-in Audits:** Audited against **1,050 installed plug-ins** (954 working, 96.3% Apple Silicon pass rate, 0 VST3/CLAP crashes) plus an 83-plug-in flagship GUI and audio/MIDI torture sweep.
-- **83-Requirement ADM / Spatial Compliance Matrix:** Verified across four dedicated spatial test suites (see [`docs/verification/ADM-COMPLIANCE.md`](https://github.com/BobClawblaw/torqwave/blob/main/docs/verification/ADM-COMPLIANCE.md)).
+- **83-Requirement ADM / Spatial Compliance Matrix:** Verified across four dedicated spatial test suites (see [`docs/verification/ADM-COMPLIANCE.md`](https://github.com/cantkow/torqwave/blob/main/docs/verification/ADM-COMPLIANCE.md)).
 - **Live Video Sync Soak (`--video`):** 29 multi-codec video checks plus repeated live playback soaks verifying `0.0 ms` drift between video frames and the heard audio clock.
-- **Public Dogfooding Fix Log:** Every studio bug found in real use is logged openly in [`docs/DOGFOODING.md`](https://github.com/BobClawblaw/torqwave/blob/main/docs/DOGFOODING.md) (`173` fixes tracked on the road to `1.0.0`).
+- **Public Dogfooding Fix Log:** Every studio bug found in real use is logged openly in [`docs/DOGFOODING.md`](https://github.com/cantkow/torqwave/blob/main/docs/DOGFOODING.md) (`173` fixes tracked on the road to `1.0.0`).
 
 ---
 

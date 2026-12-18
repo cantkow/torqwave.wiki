@@ -4,7 +4,7 @@
 
 It runs on macOS, Windows, and Linux with **zero telemetry, zero tracking, no account, and no subscription**, licensed under GNU AGPL-3.0. Everything works completely offline.
 
-![Torqwave Editor showing waveform, spectrogram, Effects Rack, and live meters](https://raw.githubusercontent.com/BobClawblaw/torqwave/main/docs/screenshots/editor.png)
+![Torqwave Editor showing waveform, spectrogram, Effects Rack, and live meters](https://raw.githubusercontent.com/cantkow/torqwave/main/docs/screenshots/editor.png)
 
 ---
 
@@ -42,7 +42,7 @@ It runs on macOS, Windows, and Linux with **zero telemetry, zero tracking, no ac
 
 ## Where Torqwave Is Right Now
 
-Torqwave is in **Feature Lock toward 1.0.0**. All major editing, DAW, instrument, spatial, and video features are in place, and every release focuses on studio dogfooding, reliability, and polish tracked openly in the [Dogfooding Fix Log](https://github.com/BobClawblaw/torqwave/blob/main/docs/DOGFOODING.md).
+Torqwave is in **Feature Lock toward 1.0.0**. All major editing, DAW, instrument, spatial, and video features are in place, and every release focuses on studio dogfooding, reliability, and polish tracked openly in the [Dogfooding Fix Log](https://github.com/cantkow/torqwave/blob/main/docs/DOGFOODING.md).
 
 We believe in being straightforward about trade-offs. See [Troubleshooting and Limitations](Troubleshooting-and-Limitations) for a clear summary of what Torqwave intentionally leaves out (such as 32-bit plug-in bridging, ARA 2, or bundled cloud AI), what is still experimental, and where Windows and Linux still need more hands-on studio hardware testing.
 
@@ -51,7 +51,7 @@ We believe in being straightforward about trade-offs. See [Troubleshooting and L
 ## Useful Links
 
 - **Offline Manual Inside the App:** Press **`F1`** (*Help > User Guide*) anytime.
-- **Latest Downloads:** [GitHub Releases](https://github.com/BobClawblaw/torqwave/releases/latest)
-- **Feature Comparison:** [Torqwave vs 15 Editors & DAWs](https://github.com/BobClawblaw/torqwave/blob/main/docs/compare/MATRIX.md)
-- **Full History:** [CHANGELOG.md](https://github.com/BobClawblaw/torqwave/blob/main/CHANGELOG.md)
-- **Issues & Feedback:** [GitHub Issues](https://github.com/BobClawblaw/torqwave/issues)
+- **Latest Downloads:** [GitHub Releases](https://github.com/cantkow/torqwave/releases/latest)
+- **Feature Comparison:** [Torqwave vs 15 Editors & DAWs](https://github.com/cantkow/torqwave/blob/main/docs/compare/MATRIX.md)
+- **Full History:** [CHANGELOG.md](https://github.com/cantkow/torqwave/blob/main/CHANGELOG.md)
+- **Issues & Feedback:** [GitHub Issues](https://github.com/cantkow/torqwave/issues)
